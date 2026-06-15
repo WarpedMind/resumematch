@@ -1,0 +1,17 @@
+# Environment variables / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Output files (saved resumes, job descriptions, analysis results)
+results/
+*.resume.txt
+*.jobdesc.txt
+
+# OS
+.DS_Store
